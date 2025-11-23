@@ -1,0 +1,6 @@
+array_manager.c
+setup1.py
+array_manager.egg-info/PKG-INFO
+array_manager.egg-info/SOURCES.txt
+array_manager.egg-info/dependency_links.txt
+array_manager.egg-info/top_level.txt

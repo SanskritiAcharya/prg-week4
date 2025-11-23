@@ -1,0 +1,6 @@
+intarray.c
+setup1.py
+arraymodule.egg-info/PKG-INFO
+arraymodule.egg-info/SOURCES.txt
+arraymodule.egg-info/dependency_links.txt
+arraymodule.egg-info/top_level.txt
